@@ -1,0 +1,11 @@
+## Interface: 120005
+## Title: LockIn Rage Bar
+## Notes: Clean Warrior rage bar with proc thresholds — yellow at 60, green at 80, flash at full
+## Author: Toxic Army
+## Version: 1.0.0
+## SavedVariables: LockInRageBarDB
+## X-Website: https://www.toxicarmy.com/addons/lockinragebar
+## X-Category: Combat
+## IconTexture: Interface\Icons\Ability_warrior_rallyingcry
+
+LockInRageBar.lua
